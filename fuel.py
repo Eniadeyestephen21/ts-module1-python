@@ -22,5 +22,4 @@ def main():
         except (ValueError, ZeroDivisionError):
             pass
         
-main()            
-                        
+main()                                 

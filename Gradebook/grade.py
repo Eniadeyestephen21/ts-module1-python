@@ -26,4 +26,4 @@ def main():
     print(f"Top student: {top_student['name']} with score {top_student['score']}")
     print(f"Bottom student: {bottom_student['name']} with score {bottom_student['score']}")
     
-main()    
+main()   

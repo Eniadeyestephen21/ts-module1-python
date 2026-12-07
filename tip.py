@@ -11,4 +11,4 @@ def main():
     print(f"leave ${tip:.2f}as a tip")
     
     
-main()   
+main()

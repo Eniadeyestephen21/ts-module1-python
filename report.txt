@@ -1,0 +1,20 @@
+STUDENT GRADE REPORT
+====================
+
+Zainab | N/A | 96 | A
+Kunle | N/A | 90 | A
+Amara | N/A | 88 | B
+Chinedu | N/A | 84 | B
+Fatima | N/A | 82 | B
+Samuel | N/A | 77 | C
+Tunde | N/A | 74 | C
+Aisha | N/A | 69 | D
+Emeka | N/A | 61 | D
+Ngozi | N/A | 55 | F
+
+CLASS SUMMARY
+Students: 10
+Mean: 77.6
+Median: 79.5
+Highest: Zainab (96)
+Lowest: Ngozi (55)

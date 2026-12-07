@@ -34,6 +34,4 @@ def main():
     print(count)
     
     
-main()    
-                               
-        
+main()        
